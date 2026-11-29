@@ -1,3 +1,4 @@
+import bibliography from '@/lib/bibliography.json';
 import materials from '@/lib/story-sources.json';
 import {MediaCredit, SourceCredit} from './SourceNotes';
 import { EditableText, SharedMedia } from "@/components/shared-editor";
@@ -92,6 +93,11 @@ export function Sources() {
         </Group>
 
         <Group letter="E" title="Online-Quellen" note="Lexika nur als Einstieg. Jede Online-Quelle braucht ein Abrufdatum.">
+          {bibliography.map(source=><li key={source.id} id={source.id === 'bibliography-1' ? 'online-quellen' : undefined} className="scroll-mt-24 pl-4 -indent-4">
+            <EditableText id={source.id+'-label'} value={source.label}/>{' · '}
+            <a className="break-all text-forest underline decoration-coral underline-offset-2" href={source.url} target="_blank" rel="noreferrer"><EditableText id={source.id+'-url'} value={source.url}/></a>{' · '}
+            <EditableText id={source.id+'-date'} value={source.date}/>
+          </li>)}
           <Entry><EditableText id="src_components_story_Sources_tsx_4753" value={"Wikipedia: \xABDer nasse Fisch. Gereon Raths erster Fall\xBB."} />{" "}
             <a className="break-all text-forest underline decoration-coral underline-offset-2" href="https://de.wikipedia.org/wiki/Der_nasse_Fisch._Gereon_Raths_erster_Fall" target="_blank" rel="noreferrer"><EditableText id="src_components_story_Sources_tsx_5103" value={"de.wikipedia.org/wiki/Der_nasse_Fisch._Gereon_Raths_erster_Fall"} /></a>{" "}<EditableText id="src_components_story_Sources_tsx_5203" value={"\xB7 abgerufen am "} /><Fill><EditableText id="src_components_story_Sources_tsx_5237" value={"Datum"} /></Fill>
           </Entry>
