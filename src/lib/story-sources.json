@@ -1,0 +1,52 @@
+{
+  "sources": {
+    "Q2": {
+      "title": "Foto zum Blutmai 1929",
+      "credit": "Agentur Schostal · «Strassenkreuzung in Berlin-Neukölln während der Maiunruhen 1929» · vermutlich 3. Mai 1929 · Deutsches Historisches Museum, Berlin · BA 97/6567 · 29.11.2026 · Nutzungsrechte nicht ausdrücklich angegeben.",
+      "why": "Verdeutlicht die politischen Spannungen und gewaltsamen Auseinandersetzungen, die auch im Roman thematisiert werden.",
+      "critique": {
+        "Autorenschaft": "Der Fotograf und dessen Auftraggeber sind anhand der vorliegenden Angaben nicht ersichtlich.",
+        "Entstehungszeit": "Mai 1929, während der Maiunruhen in Berlin-Neukölln.",
+        "Absicht": "Vermutlich die Dokumentation der Maiunruhen und ihrer Auswirkungen auf das Stadtbild.",
+        "Grenzen": "Das Foto zeigt nur eine Momentaufnahme. Es gibt keine Auskunft über den gesamten Verlauf, die Ursachen oder die Verantwortlichen der Gewalt."
+      }
+    },
+    "Q3": {
+      "title": "Stadtansicht Berlin um 1929",
+      "credit": "Fotograf nicht ermittelt · «Polizeipräsidium am Alexanderplatz – Rote Burg» · um 1929 (nicht bestätigt) · Bundesarchiv · Signatur nicht ermittelt · 29.11.2026",
+      "why": "Das Bild zeigt einen realen Schauplatz des Romans und vermittelt einen Eindruck vom Berliner Grossstadtleben während der Weimarer Republik.",
+      "critique": {
+        "Autorenschaft": "Die historische Fotografie stammt aus dem Bestand des Bundesarchivs. Der Fotograf und dessen Auftraggeber konnten nicht ermittelt werden.",
+        "Entstehungszeit": "Um 1929, während der Weimarer Republik.",
+        "Absicht": "Vermutlich die Dokumentation des Berliner Stadtbildes und des öffentlichen Lebens am Alexanderplatz.",
+        "Grenzen": "Das Foto zeigt nur eine Momentaufnahme des Stadtlebens. Es gibt keine Auskunft über die politischen und gesellschaftlichen Verhältnisse oder die Arbeit innerhalb des Polizeipräsidiums."
+      }
+    },
+    "Q4": {
+      "title": "Frauenbewegung in der Weimarer Republik",
+      "credit": "Illustrator nicht eindeutig ermittelt · «Volk und Zeit – Internationaler Frauentag, Reiht Euch ein!», Nr. 20 · 1930 · Staatsarchiv Hamburg · StAHH 720-1_221-05=1930.26 · 29.11.2026",
+      "why": "Verdeutlicht die politische Mobilisierung der Frauen und ihren Einsatz für Gleichberechtigung während der Weimarer Republik.",
+      "critique": {
+        "Autorenschaft": "Die Illustration entstand für die Zeitschrift «Volk und Zeit». Der Illustrator und Auftraggeber sind nicht eindeutig ermittelt.",
+        "Entstehungszeit": "1930, anlässlich des Internationalen Frauentags während der Weimarer Republik.",
+        "Absicht": "Frauen zum gemeinsamen politischen Engagement und zum Einsatz für ihre Rechte mobilisieren.",
+        "Grenzen": "Die Illustration vermittelt eine politische Botschaft und zeigt nicht die tatsächlichen Lebensbedingungen oder Ansichten aller Frauen."
+      }
+    },
+    "Q1": {
+      "title": "Plakat der Weimarer Zeit",
+      "credit": "«Schluss mit diesem System – KPD Liste 3» · Grafiker unbekannt, Auftraggeber: KPD / Ernst Schneller · Juli 1932 · Bundesarchiv, BArch, Plak 002-017-061",
+      "critique": {}
+    }
+  },
+  "mediaCredits": {
+    "V1": "Eigenes Video · September 2026, Landwehrkanal, Berlin · Eigene Aufnahme.",
+    "T1": "Eigene Tonaufnahme · September 2026, Berlin · Eigene Aufnahme",
+    "F1": "Ladina Berritto · Aufnahmedatum und Ort nicht angegeben · Eigene Aufnahme, Rechte am Buchcover beim jeweiligen Rechteinhaber.",
+    "K1": "Pharus-Verlag · 1929, Berlin · Berliner Stadtplansammlung · Nutzungsrechte ungeklärt.",
+    "V2": "Eigenes Video · September 2026, Berlin · Eigene Aufnahme.",
+    "T2": "Eigene Tonaufnahme · September 2026, Berlin · Eigene Aufnahme",
+    "F2": "Eigenes Bild · 29.11.2026, Pfäffikon SZ · Eigene Aufnahme.",
+    "F3": "Eigenes Bild · September 2026, Berlin · Eigene Aufnahme."
+  }
+}

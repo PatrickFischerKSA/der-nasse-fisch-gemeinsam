@@ -1,3 +1,5 @@
+import materials from '@/lib/story-sources.json';
+import {MediaCredit, SourceCredit} from './SourceNotes';
 import { EditableText, SharedMedia } from "@/components/shared-editor";
 import type { ReactNode } from "react";
 import { Fill, PlaceholderTag } from "./Placeholder";
@@ -47,7 +49,7 @@ function MediaRow({
         <span className="text-muted-foreground"><EditableText id="src_components_story_Sources_tsx_1217" value={" \xB7 "} /><EditableText id="src_components_story_Sources_tsx_1220" value={where} /></span>
         <br />
         <span className="text-xs">
-          <Fill><EditableText id="src_components_story_Sources_tsx_1301" value={"Urheber:in"} /></Fill><EditableText id="src_components_story_Sources_tsx_1318" value={" \xB7 "} /><Fill><EditableText id="src_components_story_Sources_tsx_1327" value={"Aufnahmedatum / Ort"} /></Fill><EditableText id="src_components_story_Sources_tsx_1353" value={" \xB7 "} /><Fill><EditableText id="src_components_story_Sources_tsx_1362" value={"Lizenz bzw. \xABeigene Aufnahme\xBB"} /></Fill>
+          <MediaCredit id={id}/>
         </span>
       </span>
     </li>;
@@ -104,17 +106,10 @@ export function Sources() {
         </Group>
 
         <Group letter="F" title="Historische Quellen in dieser Story" note="Jede Quelle mit vollständiger Legende wie im Text.">
-          {["Q1 · Plakat oder Flugblatt der Weimarer Zeit", "Q2 · Foto oder Zeitungsseite zum Blutmai 1929", "Q3 · Stadtansicht Berlin um 1929", "Q4 · Quelle zu deinem Aspekt"].map(q => <Entry key={q}>
-                <span className="font-medium"><EditableText id="src_components_story_Sources_tsx_6658" value={q} /></span>
-                <br />
-                <span className="text-sm">
-                  <Fill><EditableText id="src_components_story_Sources_tsx_6759" value={"Titel"} /></Fill><EditableText id="src_components_story_Sources_tsx_6771" value={" \xB7 "} /><Fill><EditableText id="src_components_story_Sources_tsx_6780" value={"Urheber:in"} /></Fill><EditableText id="src_components_story_Sources_tsx_6797" value={" \xB7 "} /><Fill><EditableText id="src_components_story_Sources_tsx_6806" value={"Datum"} /></Fill><EditableText id="src_components_story_Sources_tsx_6818" value={" \xB7 "} /><Fill><EditableText id="src_components_story_Sources_tsx_6827" value={"Archiv / Signatur"} /></Fill><EditableText id="src_components_story_Sources_tsx_6851" value={" \xB7"} /><EditableText id="src_components_story_Sources_tsx_6853" value={" "} />
-                  <Fill><EditableText id="src_components_story_Sources_tsx_6883" value={"Lizenz"} /></Fill>
-                </span>
-              </Entry>)}
+          {Object.entries(materials.sources).sort(([a],[b])=>a.localeCompare(b)).map(([id,source])=><li key={id} className="text-sm"><a href={`#quelle-${id.toLowerCase()}`} className="font-medium underline decoration-coral underline-offset-4">{id} · <EditableText id={`source-${id}-title`} value={source.title}/></a><p className="mt-1"><SourceCredit id={id}/></p></li>)}
         </Group>
 
-        <Group letter="G" title="Foto-, Video- und Tonnachweise" note="Derzeit enthält diese Seite keine fremden Bilder, Videos oder Töne. Alle Medienflächen sind Platzhalter.">
+        <Group letter="G" title="Foto-, Video- und Tonnachweise" note="Nachweise zu den in der Story verwendeten Bildern, Videos, Tonaufnahmen und der Karte.">
           <MediaRow id="V1" what="Video: Kanal heute" where="Einstieg" />
           <MediaRow id="T1" what="Atmo-Ton: Wasser / Stadt heute" where="Einstieg" />
           <MediaRow id="F1" what="Foto: deine Romanausgabe" where="Kapitel 1" />

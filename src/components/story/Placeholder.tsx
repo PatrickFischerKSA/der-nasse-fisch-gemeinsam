@@ -1,4 +1,5 @@
-import { EditableText, SharedMedia } from "@/components/shared-editor";
+import {SourceCredit, SourceNotes} from "./SourceNotes";
+import { EditableText, SharedMedia, useStoryContent } from "@/components/shared-editor";
 import { OriginalMedia } from "./OriginalMedia";
 import { AudioLines, Camera, FileText, Map, Play, Quote, Video, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
@@ -157,6 +158,7 @@ export function MediaPlaceholder({
   /** Recording plan for own material. */
   shot?: Shot;
 }) {
+  const loaded = !!useStoryContent().media["original_"+id];
   const Icon = icons[kind];
   return <figure className={cn("w-full", className)}>
       <OriginalMedia id={id} title={title} kind={kind === "Video" ? "video" : "img"}><div className={cn("relative flex w-full flex-col items-center gap-3 rounded-sm px-6 text-center", alignTop ? "justify-start pt-20" : "justify-center", dark ? "placeholder-surface-dark text-forest-foreground" : "placeholder-surface text-foreground")} style={{
@@ -171,7 +173,7 @@ export function MediaPlaceholder({
             <EditableText id="src_components_story_Placeholder_tsx_6348" value={hint} />
           </p> : null}
       </div></OriginalMedia>
-      <figcaption className={cn("mt-2 text-xs leading-relaxed", dark ? "text-forest-muted" : "text-muted-foreground")}>
+      {!loaded && <figcaption className={cn("mt-2 text-xs leading-relaxed", dark ? "text-forest-muted" : "text-muted-foreground")}>
         <EditableText id="src_components_story_Placeholder_tsx_6535" value={caption ?? <>
             <Fill>Bildlegende</Fill> ·{" "}
             {shot ? <>
@@ -182,7 +184,7 @@ export function MediaPlaceholder({
           </>} />
         <EditableText id="src_components_story_Placeholder_tsx_6804" value={task ? <MediaTask task={task} dark={dark} /> : null} />
         <EditableText id="src_components_story_Placeholder_tsx_6866" value={shot ? <ShotProtocol shot={shot} kind={kind} dark={dark} /> : null} />
-      </figcaption>
+      </figcaption>}
     </figure>;
 }
 
@@ -262,7 +264,6 @@ export function SourceFigure({
   supports?: string;
   ratio?: string;
 }) {
-  const meta = ["Urheber:in", "Titel", "Jahr", "Institution / Archiv", "Signatur oder URL", "Abrufdatum", "Lizenz / Nutzungsrecht"];
   const critique: [string, string][] = [["Autorenschaft", "Wer hat die Quelle gemacht – und in wessen Auftrag?"], ["Entstehungszeit", "Wann genau – vor, während oder nach dem Ereignis?"], ["Absicht", "Wen wollte sie überzeugen, informieren, mobilisieren?"], ["Grenzen", "Was zeigt sie nicht? Was ist unsicher?"]];
   return <figure id={`quelle-${id.toLowerCase()}`} className="w-full scroll-mt-24 border-t-2 border-forest pt-3">
       <div className="mb-3 flex items-baseline justify-between gap-3">
@@ -280,16 +281,12 @@ export function SourceFigure({
         <p className="max-w-[34ch] text-xs leading-relaxed text-muted-foreground"><EditableText id="src_components_story_Placeholder_tsx_11373" value={suggestion} /></p>
       </div></OriginalMedia>
       <figcaption className="mt-3 space-y-3 text-xs leading-relaxed">
-        <p>
-          <EditableText id="src_components_story_Placeholder_tsx_11511" value={meta.map((m, i) => <span key={m}>
-              {i > 0 ? " · " : null}
-              <Fill>{m}</Fill>
-            </span>)} />
-        </p>
+        <p><SourceCredit id={id}/></p>
         <EditableText id="src_components_story_Placeholder_tsx_11657" value={supports ? <p className="text-muted-foreground">
             <span className="font-semibold text-foreground">Belegt: </span>
             {supports}
           </p> : null} />
+        {id === "Q1" ? <>
         <p className="border-l-2 border-coral pl-3 text-muted-foreground">
           <span className="font-semibold text-foreground"><EditableText id="src_components_story_Placeholder_tsx_11962" value={"Warum diese Quelle? "} /></span>
           <EditableText id="src_components_story_Placeholder_tsx_12000" value={why} />
@@ -305,6 +302,7 @@ export function SourceFigure({
               </div>)}
           </dl>
         </div>
+        </> : <SourceNotes id={id}/>}
       </figcaption>
     </figure>;
 }
