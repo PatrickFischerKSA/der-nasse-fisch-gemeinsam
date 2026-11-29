@@ -291,9 +291,9 @@ export function SourceFigure({
           <span className="font-semibold text-foreground"><EditableText id="src_components_story_Placeholder_tsx_11962" value={"Warum diese Quelle? "} /></span>
           <EditableText id="src_components_story_Placeholder_tsx_12000" value={why} />
         </p>
-        <div>
-          <p className="kicker text-[0.65rem] text-forest"><EditableText id="src_components_story_Placeholder_tsx_12092" value={"Quellenkritik"} /></p>
-          <dl className="mt-1.5 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1.5">
+        <details className="group">
+          <summary className="kicker cursor-pointer text-forest">Quellenkritik</summary>
+          <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-3 gap-y-3">
             {critique.map(([k, q]) => <div key={k} className="contents">
                 <dt className="font-medium"><EditableText id="src_components_story_Placeholder_tsx_12305" value={k} /></dt>
                 <dd className="text-muted-foreground">
@@ -301,7 +301,7 @@ export function SourceFigure({
                 </dd>
               </div>)}
           </dl>
-        </div>
+        </details>
         </> : <SourceNotes id={id}/>}
       </figcaption>
     </figure>;
