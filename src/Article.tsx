@@ -19,7 +19,6 @@ export default function Story() {
 <section id="anfang" className="flex min-h-[100svh] flex-col justify-center border-y border-border px-6 py-24">
         <div className="mx-auto w-full max-w-xl">
           <Reveal>
-            <p className="kicker text-coral-ink"><EditableText id="src_Article_tsx_4037" value={"Eine Scrollstory"} /></p>
             <h1 className="font-display mt-6 text-[4.25rem] leading-[0.92] font-medium tracking-tight sm:text-8xl"><EditableText id="src_Article_tsx_4173" value={"Der"} /><br /><EditableText id="src_Article_tsx_4212" value={"nasse"} /><br />
               <span className="italic text-forest"><EditableText id="src_Article_tsx_4305" value={"Fisch"} /></span>
             </h1>
@@ -201,7 +200,7 @@ export default function Story() {
 <HomeSection id="original-11" label="Fusszeile">
 <footer className="bg-forest-deep px-6 py-10 text-forest-muted">
         <div className="mx-auto flex max-w-xl items-center justify-between text-xs">
-          <span className="font-display text-base italic text-forest-foreground"><EditableText id="src_Article_tsx_21325" value={"Der nasse Fisch"} /></span>
+          <span className="font-display text-base italic text-forest-foreground"><EditableText id="footer-topic" value={"Literatur und Geschichte"} /></span>
           <a href="#anfang" className="underline decoration-coral-bright underline-offset-4"><EditableText id="src_Article_tsx_21440" value={"Zur\xFCck zum Anfang"} /></a>
         </div>
       </footer>
