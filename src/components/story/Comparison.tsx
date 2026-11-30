@@ -32,9 +32,9 @@ export function Comparison() {
           <Fill><EditableText id="src_components_story_Comparison_tsx_1054" value={"Mechanismus in deinen eigenen Worten"} /></Fill>
         </p>
       </Row>
-      <Row label="1929 · Roman"><EditableText id="src_components_story_Comparison_tsx_1156" value={"Nach der Kritik am Polizeieinsatz im Mai soll ein rasch gel\xF6ster Mordfall zeigen, \xABdass die Polizei weiterhin das Heft in der Hand halte\xBB (S. 229)."} /></Row>
+      <Row label="1929 · Roman"><EditableText id="src_components_story_Comparison_tsx_1156" value={"Nach der Kritik am Polizeieinsatz im Mai soll ein rasch gel\xF6ster Mordfall zeigen, \xABdass die Polizei weiterhin das Heft in der Hand halte\xBB (S. 229)."} /><p className="mt-2 text-muted-foreground"><Fill><EditableText id="src_components_story_Comparison_tsx_1477" value={"Eine belegte Reaktion, z. B. aus Presse oder Parlament, mit Quelle"} /></Fill></p></Row>
       <Row label="1929 · Geschichte"><EditableText id="src_components_story_Comparison_tsx_1371" value={"Der Polizeieinsatz am 1. Mai 1929 wird \xF6ffentlich kritisiert. "} /><Ref to="Q2" /><EditableText id="src_components_story_Comparison_tsx_1457" value={" "} />
-        <Fill><EditableText id="src_components_story_Comparison_tsx_1477" value={"Eine belegte Reaktion, z. B. aus Presse oder Parlament, mit Quelle"} /></Fill>
+
       </Row>
       <Row label="Heute">
         <Fill><EditableText id="src_components_story_Comparison_tsx_1604" value={"Ein klar benannter Fall von heute: Wer, wo, wann? Mit Quelle und Datum"} /></Fill>

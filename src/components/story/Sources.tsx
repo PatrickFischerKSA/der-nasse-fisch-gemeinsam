@@ -116,13 +116,13 @@ export function Sources() {
         </Group>
 
         <Group letter="G" title="Foto-, Video- und Tonnachweise" note="Nachweise zu den in der Story verwendeten Bildern, Videos, Tonaufnahmen und der Karte.">
-          <MediaRow id="V1" what="Video: Kanal heute" where="Einstieg" />
-          <MediaRow id="T1" what="Atmo-Ton: Wasser / Stadt heute" where="Einstieg" />
+          <MediaRow id="V1" what="Video: Kanal heute" where="Kapitel 5" />
+          <MediaRow id="T1" what="Atmo-Ton: Wasser / Stadt heute" where="Kapitel 5" />
           <MediaRow id="F1" what="Foto: deine Romanausgabe" where="Kapitel 1" />
           <MediaRow id="K1" what="Karte: Schauplätze" where="Kapitel 1" />
-          <MediaRow id="V2" what="Video: Grossstadt heute" where="Kapitel 2" />
-          <MediaRow id="T2" what="Atmo-Ton: Verkehr / Strasse" where="Kapitel 2" />
-          <MediaRow id="F2" what="Foto: zu deinem Aspekt" where="Kapitel 4" />
+          <MediaRow id="V2" what="Video: Grossstadt heute" where="Kapitel 5" />
+          <MediaRow id="T2" what="Atmo-Ton: Verkehr / Strasse" where="Kapitel 5" />
+          <MediaRow id="F2" what="Foto: Frauen vor dem Brandenburger Tor" where="Kapitel 3" />
           <MediaRow id="F3" what="Foto: dein Gegenwartsbild" where="Kapitel 5" />
         </Group>
 
