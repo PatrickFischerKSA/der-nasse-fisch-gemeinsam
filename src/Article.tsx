@@ -2,7 +2,8 @@ import { EditableText, SharedMedia } from "@/components/shared-editor";
 import { HomeSections, HomeSection, HomePageContent } from "@/components/site-manager";
 import { FactFiction } from "@/components/story/FactFiction";
 import { ArrowDown } from "lucide-react";
-import { ProgressBar } from "@/components/story/ProgressBar";
+import { ChapterReader } from "@/components/story/ChapterReader";
+import { ProgressBar, ChapterPagination } from "@/components/story/ProgressBar";
 import { Reveal } from "@/components/story/Reveal";
 import { Chapter, ChapterOpener, Station } from "@/components/story/Station";
 import { AtmoPlaceholder, Check, Fill, MediaPlaceholder, PlaceholderTag, QuotePlaceholder, SourceFigure } from "@/components/story/Placeholder";
@@ -10,7 +11,7 @@ import { Comparison } from "@/components/story/Comparison";
 import { NovelQuote } from "@/components/story/NovelQuote";
 import { Sources } from "@/components/story/Sources";
 export default function Story() {
- return <main className="overflow-x-clip"><HomeSections>
+ return <main className="overflow-x-clip"><ChapterReader><HomeSections>
 <HomeSection id="original-0" label="Kapitelnavigation">
 <ProgressBar />
 </HomeSection>
@@ -196,6 +197,7 @@ export default function Story() {
 <HomeSection id="story-home-after" label="Weitere Inhalte">
 <HomePageContent position="after"/>
 </HomeSection>
+<HomeSection id="chapter-pagination" label="Zwischen Kapiteln wechseln"><ChapterPagination /></HomeSection>
 <HomeSection id="original-11" label="Fusszeile">
 <footer className="bg-forest-deep px-6 py-10 text-forest-muted">
         <div className="mx-auto flex max-w-xl items-center justify-between text-xs">
@@ -204,5 +206,5 @@ export default function Story() {
         </div>
       </footer>
 </HomeSection>
-</HomeSections></main>;
+</HomeSections></ChapterReader></main>;
 }

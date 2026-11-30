@@ -22,7 +22,7 @@ export function Station({
   dark?: boolean;
   className?: string;
 }) {
-  return <section className={cn("flex min-h-[88svh] flex-col justify-center px-6 py-20", dark && "bg-forest-deep text-forest-foreground", className)}>
+  return <section data-story-station className={cn("flex min-h-[88svh] flex-col justify-center px-6 py-20", dark && "bg-forest-deep text-forest-foreground", className)}>
       <div className="mx-auto w-full max-w-xl">
         <Reveal>
           <div className={cn("flex items-center gap-3", dark ? "text-forest-muted" : "text-muted-foreground")}>

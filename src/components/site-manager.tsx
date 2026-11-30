@@ -1,3 +1,5 @@
+import {useChapterNavigation} from './story/ChapterReader';
+import {sectionInChapter} from '@/lib/chapter-navigation';
 import {pageTemplates,templateBlocks,appendTemplate,duplicatePage,type TemplateId,type PageLayout} from '@/lib/page-templates';
 import {Children,createContext,isValidElement,useContext,useEffect,useState,type ReactNode} from 'react';
 import {toast} from 'sonner';
@@ -8,11 +10,13 @@ type SectionInfo={id:string;label:string};
 type ContextValue={layouts:SectionLayout[];register:(items:SectionInfo[])=>void;home?:SitePage;placement?:string;onCaption?:(id:string,caption:string)=>void};
 const LayoutContext=createContext<ContextValue>({layouts:[],register:()=>{}});
 export function HomeSection({children}:{id:string;label:string;children:ReactNode}){return <>{children}</>;}
+export const useHomeSectionLayouts=()=>useContext(LayoutContext).layouts;
 export function HomeSections({children}:{children:ReactNode}){
+ const navigation=useChapterNavigation();
  const ctx=useContext(LayoutContext),items=Children.toArray(children).filter(isValidElement<{id:string;label:string}>);
  const signature=items.map(x=>x.props.id+':'+x.props.label).join('|');
  useEffect(()=>{ctx.register(items.map(x=>({id:x.props.id,label:x.props.label})));},[signature,ctx.register]);
- return <>{items.map((el,i)=>({el,...(ctx.layouts.find(x=>x.id===el.props.id)||{id:el.props.id,order:i,visible:true})})).filter(x=>x.visible).sort((a,b)=>a.order-b.order).map(x=>x.el)}</>;
+ return <>{items.map((el,i)=>({el,...(ctx.layouts.find(x=>x.id===el.props.id)||{id:el.props.id,order:i,visible:true})})).filter(x=>x.visible&&(!navigation||sectionInChapter(x.id,navigation.active))).sort((a,b)=>a.order-b.order).map(x=>x.el)}</>;
 }
 export function HomePageContent({position='before'}:{position?:'before'|'after'}) {
  const ctx=useContext(LayoutContext);
