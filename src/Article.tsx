@@ -35,13 +35,8 @@ export default function Story() {
         </div>
       </section>
 </HomeSection>
-<HomeSection id="original-2" label="Auftakt im Roman">
-<div id="auftakt"><Station num="00" layer="Im Roman" title={<><EditableText id="src_Article_tsx_2847" value={"An diesem Wasser beginnt 1929 ein Kriminalfall."} /></>} media={<NovelQuote page={82} context="Bergung am Tempelhofer Ufer, nachts, nahe dem U-Bahnhof Möckernbrücke."><EditableText id="src_Article_tsx_3009" value={"Das Auto hing am Haken des Bergungskrans wie ein zu gro\xDF geratener Fisch."} /></NovelQuote>}>
-          <p><EditableText id="src_Article_tsx_3139" value={"In Volker Kutschers Roman zieht ein Kran ein Auto aus dem Landwehrkanal. Am Steuer sitzt ein Toter, schwer misshandelt. Niemand weiss, wer er ist."} /></p>
-        </Station></div>
-</HomeSection>
-<HomeSection id="original-4" label="Fall und Schauplätze">
-<Chapter id="fall"><ChapterOpener id="fall" num="01" label="Der Fall" title={<><EditableText id="src_Article_tsx_5211" value={"Ein Toter ohne Namen."} /></>} lede="Berlin, Frühjahr 1929. Ein Kommissar aus Köln sucht seine Chance – und findet einen Fall, der zu gross für ihn ist.">
+
+<HomeSection id="story-fall-opening" label="Kapitel 01 – Auftakt"><ChapterOpener id="fall" num="01" label="Der Fall" title={<><EditableText id="src_Article_tsx_5211" value={"Ein Toter ohne Namen."} /></>} lede="Berlin, Frühjahr 1929. Ein Kommissar aus Köln sucht seine Chance – und findet einen Fall, der zu gross für ihn ist.">
           <ol className="border-t border-forest-muted/30 text-sm">
             {[["I", "Der Tote im Landwehrkanal", "28. April – 10. Mai 1929"], ["II", "Inspektion A", "11. – 21. Mai 1929"], ["III", "Die ganze Wahrheit", "22. Mai – 21. Juni 1929"]].map(([n, t, d]) => <li key={n} className="grid grid-cols-[2rem_1fr] border-b border-forest-muted/30 py-3">
                 <span className="font-display text-coral-bright"><EditableText id="src_Article_tsx_5782" value={n} /></span>
@@ -52,7 +47,37 @@ export default function Story() {
               </li>)}
           </ol>
           <p className="mt-3 text-xs text-forest-muted"><EditableText id="src_Article_tsx_6035" value={"Die drei Teile des Romans."} /></p>
-        </ChapterOpener>
+        </ChapterOpener></HomeSection>
+<HomeSection id="original-1" label="Landwehrkanal als Einstieg">
+<section id="heute" data-chapter="heute" className="relative flex min-h-[100svh] flex-col bg-forest-deep text-forest-foreground">
+        <div className="relative mx-auto w-full max-w-xl px-6 pt-16">
+          <MediaPlaceholder kind="Video" id="V1" dark alignTop ratio="16 / 9" className="w-full" title="Eigenes Video: ein Kanal in der Stadt, heute" hint="10–15 Sekunden, Querformat oder Hochformat, ohne erkennbare Personen. Ideal: Landwehrkanal Berlin – oder ein Fluss/Kanal in deiner Stadt." caption={<span className="sr-only"><EditableText id="src_Article_tsx_1526" value={"Video-Platzhalter"} /></span>} />
+        </div>
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-forest-deep via-forest-deep/80 to-transparent" />
+        <div className="relative mt-auto px-6 pb-14">
+          <div className="mx-auto max-w-xl">
+            <Reveal>
+              <p className="kicker text-coral-bright"><EditableText id="src_Article_tsx_1906" value={"Heute"} /></p>
+              <h3 className="font-display mt-4 text-[2.6rem] leading-[1.04] font-medium text-balance"><EditableText id="src_Article_tsx_2018" value={"Der Landwehrkanal: Ein Kanal mitten in Berlin. Ausflugsboote, Velos, Menschen am Ufer."} /></h3>
+            </Reveal>
+            <Reveal delay={200}>
+              <div className="mt-8">
+                <AtmoPlaceholder id="T1" dark title="Atmo: Wasser und Stadt, heute" hint="20–40 s eigene Aufnahme am Wasser. Startet erst nach Tippen." />
+              </div>
+            </Reveal>
+            <a href="#auftakt" className="scroll-cue mt-10 inline-flex items-center gap-2 text-sm text-forest-muted" aria-label="Zum Romanauftakt">
+              <ArrowDown className="size-4" /><EditableText id="src_Article_tsx_2625" value={" Scrollen"} /></a>
+          </div>
+        </div>
+      </section>
+</HomeSection>
+<HomeSection id="original-2" label="Auftakt im Roman">
+<div id="auftakt"><Station num="1.0" layer="Im Roman" title={<><EditableText id="src_Article_tsx_2847" value={"An diesem Wasser beginnt 1929 ein Kriminalfall."} /></>} media={<NovelQuote page={82} context="Bergung am Tempelhofer Ufer, nachts, nahe dem U-Bahnhof Möckernbrücke."><EditableText id="src_Article_tsx_3009" value={"Das Auto hing am Haken des Bergungskrans wie ein zu gro\xDF geratener Fisch."} /></NovelQuote>}>
+          <p><EditableText id="src_Article_tsx_3139" value={"In Volker Kutschers Roman zieht ein Kran ein Auto aus dem Landwehrkanal. Am Steuer sitzt ein Toter, schwer misshandelt. Niemand weiss, wer er ist."} /></p>
+        </Station></div>
+</HomeSection>
+<HomeSection id="original-4" label="Fall und Schauplätze">
+<Chapter id="fall">
 <Station num="1.1" layer="Im Roman" title={<><EditableText id="src_Article_tsx_8623" value={"Ein \xABnasser Fisch\xBB ist ein Fall, der nie gel\xF6st wird."} /></>} media={<>
             <NovelQuote page={270} context="Charlotte Ritter im Gespräch mit Rath. Danach heisst es: «So nannten sie in der Burg die ungelösten Fälle.»"><EditableText id="src_Article_tsx_8844" value={"Gl\xFCcklicherweise haben wir unter Gennat nicht allzu viele nasse Fische."} /></NovelQuote>
             <MediaPlaceholder kind="Karte" id="K1" ratio="1 / 1" title="Karte: Schauplätze im Berlin von 1929" hint="Markieren: Polizeipräsidium Alexanderplatz · Landwehrkanal · Wedding · Neukölln. Eigene Karte (z. B. OpenStreetMap, Lizenz ODbL nennen) oder historischer Stadtplan mit Nachweis." caption={<><EditableText id="src_Article_tsx_9264" value={"Karte: "} /><Fill><EditableText id="src_Article_tsx_9296" value={"Kartengrundlage, Lizenz"} /></Fill><EditableText id="src_Article_tsx_9326" value={" \xB7 Bearbeitung: "} /><Fill><EditableText id="src_Article_tsx_9348" value={"Dein Name"} /></Fill>
@@ -157,29 +182,7 @@ export default function Story() {
 
             </>}><p><EditableText id="today-city-bridge" value={"Unsere Aufnahmen aus Berlin 2026 zeigen Verkehr, Stimmen und Bewegung. Sie halten heutige Eindrücke fest. Der Roman und die historischen Quellen erzählen, wie sich das Leben an diesen Orten 1929 unterschied."}/></p></Station></Chapter>
 </HomeSection>
-<HomeSection id="original-1" label="Zurück am Landwehrkanal">
-<section id="heute" data-chapter="heute" className="relative flex min-h-[100svh] flex-col bg-forest-deep text-forest-foreground">
-        <div className="relative mx-auto w-full max-w-xl px-6 pt-16">
-          <MediaPlaceholder kind="Video" id="V1" dark alignTop ratio="16 / 9" className="w-full" title="Eigenes Video: ein Kanal in der Stadt, heute" hint="10–15 Sekunden, Querformat oder Hochformat, ohne erkennbare Personen. Ideal: Landwehrkanal Berlin – oder ein Fluss/Kanal in deiner Stadt." caption={<span className="sr-only"><EditableText id="src_Article_tsx_1526" value={"Video-Platzhalter"} /></span>} />
-        </div>
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-forest-deep via-forest-deep/80 to-transparent" />
-        <div className="relative mt-auto px-6 pb-14">
-          <div className="mx-auto max-w-xl">
-            <Reveal>
-              <p className="kicker text-coral-bright"><EditableText id="src_Article_tsx_1906" value={"Heute"} /></p>
-              <h3 className="font-display mt-4 text-[2.6rem] leading-[1.04] font-medium text-balance"><EditableText id="src_Article_tsx_2018" value={"Der Landwehrkanal: Ein Kanal mitten in Berlin. Ausflugsboote, Velos, Menschen am Ufer."} /></h3>
-            </Reveal>
-            <Reveal delay={200}>
-              <div className="mt-8">
-                <AtmoPlaceholder id="T1" dark title="Atmo: Wasser und Stadt, heute" hint="20–40 s eigene Aufnahme am Wasser. Startet erst nach Tippen." />
-              </div>
-            </Reveal>
-            <a href="#fazit" className="scroll-cue mt-10 inline-flex items-center gap-2 text-sm text-forest-muted" aria-label="Zum Fazit">
-              <ArrowDown className="size-4" /><EditableText id="src_Article_tsx_2625" value={" Scrollen"} /></a>
-          </div>
-        </div>
-      </section>
-</HomeSection>
+
 <HomeSection id="story-finale" label="Fazit">
 <div id="fazit"><Station className="scroll-mt-20" num="5.3" layer="Heute" title={<><EditableText id="src_Article_tsx_19892" value={"Der Roman ist zu Ende. Die Frage nicht."} /></>} media={<MediaPlaceholder kind="Foto" id="F3" ratio="4 / 5" title="Eigenes Bild: zurück am Wasser, heute" hint="Schliesst den Kreis zum Einstieg. Gleicher Ort, anderer Blick." />}>
           <p>

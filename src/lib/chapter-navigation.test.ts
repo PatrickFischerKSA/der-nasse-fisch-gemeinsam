@@ -8,7 +8,7 @@ describe('chapter navigation',()=>{
  it('resolves chapter links, historical links and sources into their existing chapter',()=>{
   expect(chapterForUrl('https://example.org/story/?chapter=aspekt')).toBe('aspekt');
   expect(chapterForUrl('https://example.org/story/#thema')).toBe('thema');
-  expect(chapterForUrl('https://example.org/story/#heute')).toBe('gegenwart');
+  expect(chapterForUrl('https://example.org/story/#heute')).toBe('fall');
   expect(chapterForUrl('https://example.org/story/#werkstatt')).toBe('quellen');
   expect(chapterForUrl('https://example.org/story/?chapter=thema#quelle-q2')).toBe('kontext');
   expect(chapterForUrl('https://example.org/story/#quelle-q3')).toBe('fall');
@@ -27,7 +27,7 @@ describe('chapter navigation',()=>{
   expect(new Set(all).size).toBe(all.length);
   for(const section of all)expect(chapters.filter(c=>sectionInChapter(section,c.id))).toHaveLength(1);
   for(const chapter of chapters){expect(sectionInChapter('original-0',chapter.id)).toBe(true);expect(sectionInChapter('chapter-pagination',chapter.id)).toBe(true);}
-  expect(sectionInChapter('original-1','gegenwart')).toBe(true);
+  expect(sectionInChapter('original-1','fall')).toBe(true);
   expect(sectionInChapter('original-1','anfang')).toBe(false);
  });
 });

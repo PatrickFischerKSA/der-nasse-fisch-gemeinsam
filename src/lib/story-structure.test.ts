@@ -9,7 +9,7 @@ function attr(node:any,key:string){return node.openingElement?.attributes.find((
 const sections:any[]=[];walk(ast,n=>{if(name(n)==='HomeSection')sections.push(n);});
 function within(section:string,component:string){const matches:any[]=[];walk(sections.find(s=>attr(s,'id')===section),n=>{if(name(n)===component)matches.push(n);});return matches;}
 it('follows the approved narrative and connects the police comparison directly to its analysis',()=>{
- expect(sections.map(s=>attr(s,'id')).filter(id=>['original-3','original-2','original-4','original-5','original-7','original-6','original-8','original-1','story-finale'].includes(id))).toEqual(['original-3','original-2','original-4','original-5','original-7','original-6','original-8','original-1','story-finale']);
+ expect(sections.map(s=>attr(s,'id')).filter(id=>['original-3','original-2','original-4','original-5','original-7','original-6','original-8','original-1','story-finale'].includes(id))).toEqual(['original-3','original-1','original-2','original-4','original-5','original-7','original-6','original-8','story-finale']);
  expect(within('original-6','Comparison')).toHaveLength(1);
  expect(within('original-8','Comparison')).toHaveLength(0);
  expect(chapters.map(c=>c.id)).toEqual(['anfang','fall','kontext','aspekt','thema','gegenwart','quellen']);
